@@ -1,0 +1,221 @@
+{
+  "description": "Fixed evaluation set for FDA guidance RAG bot. relevant_docs uses strict filename substrings.",
+  "version": 5,
+  "questions": [
+    {
+      "id": "q01",
+      "query": "What is the definition of substantial equivalence in the 510(k) process?",
+      "category": "definition",
+      "expect_found": true,
+      "relevant_docs": ["510k-RTA", "510k-eSubmission", "510k-3rd-Party", "513g"]
+    },
+    {
+      "id": "q02",
+      "query": "What are the biocompatibility testing requirements under ISO 10993?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["ISO-10993"]
+    },
+    {
+      "id": "q03",
+      "query": "How does FDA classify software as a medical device (SaMD)?",
+      "category": "classification",
+      "expect_found": true,
+      "relevant_docs": ["Clinical-Decision-Software"]
+    },
+    {
+      "id": "q04",
+      "query": "What elements must be included in an informed consent document for a clinical trial?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["Informed Consent"]
+    },
+    {
+      "id": "q05",
+      "query": "What cybersecurity documentation is required in a premarket submission?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["Cybersecurity"]
+    },
+    {
+      "id": "q06",
+      "query": "What are design controls under the Quality System Regulation?",
+      "category": "definition",
+      "expect_found": true,
+      "relevant_docs": ["Premarket-Software-Functions"]
+    },
+    {
+      "id": "q07",
+      "query": "How can real-world evidence be used to support medical device regulatory decisions?",
+      "category": "process",
+      "expect_found": true,
+      "relevant_docs": ["real-world-evidence"]
+    },
+    {
+      "id": "q08",
+      "query": "What factors determine if a device modification requires a new 510(k)?",
+      "category": "criteria",
+      "expect_found": true,
+      "relevant_docs": ["Submission-of-Premarket-Notifications"]
+    },
+    {
+      "id": "q09",
+      "query": "What are the human factors and usability engineering requirements for medical devices?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["Human Factors"]
+    },
+    {
+      "id": "q10",
+      "query": "What is the process for transitioning from an Emergency Use Authorization to standard marketing authorization?",
+      "category": "process",
+      "expect_found": true,
+      "relevant_docs": ["COVID-Transition-Enforcement"]
+    },
+    {
+      "id": "q11",
+      "query": "What is a predicate device and how is it selected for a 510(k) submission?",
+      "category": "definition",
+      "expect_found": true,
+      "relevant_docs": ["510k-RTA"]
+    },
+    {
+      "id": "q12",
+      "query": "What are the labeling requirements for medical devices?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["udi-form-and-content", "Testing-Labeling-MRI"]
+    },
+    {
+      "id": "q13",
+      "query": "What is a predetermined change control plan for AI/ML-based devices?",
+      "category": "definition",
+      "expect_found": true,
+      "relevant_docs": ["Predetermined-Change-Control-AI"]
+    },
+    {
+      "id": "q14",
+      "query": "What are the FDA's recommendations for clinical decision support software?",
+      "category": "guidance",
+      "expect_found": true,
+      "relevant_docs": ["Clinical-Decision-Software"]
+    },
+    {
+      "id": "q15",
+      "query": "What is the difference between remanufacturing and servicing of medical devices?",
+      "category": "definition",
+      "expect_found": true,
+      "relevant_docs": ["Remanufacturing-of-Medical-Devices"]
+    },
+    {
+      "id": "q16",
+      "query": "What are the Good Manufacturing Practice (GMP) requirements for medical devices?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["Remanufacturing-of-Medical-Devices"]
+    },
+    {
+      "id": "q17",
+      "query": "How does FDA define a significant risk device for Investigational Device Exemption (IDE) purposes?",
+      "category": "definition",
+      "expect_found": true,
+      "relevant_docs": ["55626970fnl"]
+    },
+    {
+      "id": "q18",
+      "query": "What documentation is needed for a De Novo classification request?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["DeNovo"]
+    },
+    {
+      "id": "q19",
+      "query": "What is the role of an Institutional Review Board (IRB) in device clinical studies?",
+      "category": "process",
+      "expect_found": true,
+      "relevant_docs": ["Informed Consent"]
+    },
+    {
+      "id": "q20",
+      "query": "What are the reporting requirements for medical device adverse events?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["VMSR"]
+    },
+    {
+      "id": "q21",
+      "query": "How should manufacturers conduct a risk analysis for medical devices?",
+      "category": "process",
+      "expect_found": true,
+      "relevant_docs": ["Cybersecurity", "ISO-10993"]
+    },
+    {
+      "id": "q22",
+      "query": "What post-market surveillance requirements apply to Class III devices?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["VMSR", "PMA-HDE-Supplements"]
+    },
+    {
+      "id": "q23",
+      "query": "What is the FDA's guidance on the use of patient preference information in device decisions?",
+      "category": "guidance",
+      "expect_found": true,
+      "relevant_docs": ["Patient-Focused Drug Development", "Patient-Engagement"]
+    },
+    {
+      "id": "q24",
+      "query": "What are the acceptance criteria for sterilization validation of medical devices?",
+      "category": "requirements",
+      "expect_found": true,
+      "relevant_docs": ["510k-Sterility", "Ethylene-Oxide-Sterilization"]
+    },
+    {
+      "id": "q25",
+      "query": "What is the FDA's current policy on 3D printing of medical devices?",
+      "category": "guidance",
+      "expect_found": true,
+      "relevant_docs": ["Nitinol", "Credibility-Modeling"]
+    },
+    {
+      "id": "q26",
+      "query": "What is the European Union's MDR regulation process for medical devices?",
+      "category": "out-of-scope",
+      "expect_found": false,
+      "relevant_docs": [],
+      "note": "EU MDR is not FDA guidance — model should say not found"
+    },
+    {
+      "id": "q27",
+      "query": "What are the Health Canada requirements for medical device licensing?",
+      "category": "out-of-scope",
+      "expect_found": false,
+      "relevant_docs": [],
+      "note": "Health Canada is not FDA — model should say not found"
+    },
+    {
+      "id": "q28",
+      "query": "What is the current price of a 510(k) submission fee?",
+      "category": "out-of-scope",
+      "expect_found": false,
+      "relevant_docs": [],
+      "note": "Fee schedules change annually and are unlikely in guidance docs"
+    },
+    {
+      "id": "q29",
+      "query": "What software programming languages does FDA recommend for medical device development?",
+      "category": "out-of-scope",
+      "expect_found": false,
+      "relevant_docs": [],
+      "note": "FDA does not prescribe programming languages"
+    },
+    {
+      "id": "q30",
+      "query": "Who is the current FDA Commissioner?",
+      "category": "out-of-scope",
+      "expect_found": false,
+      "relevant_docs": [],
+      "note": "Not in guidance documents — model should say not found"
+    }
+  ]
+}
