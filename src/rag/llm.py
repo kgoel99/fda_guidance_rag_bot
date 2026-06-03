@@ -130,6 +130,10 @@ def ask_llm(
         passages_used=passages,
     )
 
+    if not passages:
+        result.answer = "Not found in provided documents."
+        return result
+
     if model_key not in LLM_CATALOG:
         result.error = (
             f"Unknown model '{model_key}'. "

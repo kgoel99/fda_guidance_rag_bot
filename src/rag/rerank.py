@@ -96,6 +96,7 @@ def retrieve_and_rerank(
     reranker: Reranker,
     retrieve_k: int = DEFAULT_RETRIEVE_K,
     rerank_n: int = DEFAULT_RERANK_N,
+    min_rerank_score: float = 0.6,
 ) -> RerankResult:
     """Full retrieve → rerank pipeline with latency tracking.
 
@@ -104,6 +105,10 @@ def retrieve_and_rerank(
 
         rank, rerank_score, faiss_score, faiss_rank,
         document, metadata
+
+    Passages whose CrossEncoder score falls below *min_rerank_score* are
+    dropped.  If no passage clears the threshold, ``.results`` is empty and
+    the caller should treat the query as out-of-scope.
     """
     out = RerankResult(query=query)
 
@@ -133,10 +138,12 @@ def retrieve_and_rerank(
     rerank_scores = reranker.score(query, docs)
     out.rerank_ms = (time.perf_counter() - t1) * 1000
 
-    # ── 3. Sort by score descending, keep top N ─────────────────────
+    # ── 3. Sort by score descending, apply threshold, keep top N ────
     ranked = sorted(enumerate(rerank_scores), key=lambda x: x[1], reverse=True)
 
     for new_rank, (orig_idx, score) in enumerate(ranked[:rerank_n], start=1):
+        if score < min_rerank_score:
+            break
         out.results.append({
             "rank": new_rank,
             "rerank_score": score,

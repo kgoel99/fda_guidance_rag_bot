@@ -1,4 +1,4 @@
-"""Phase B – Heading-aware chunking of FDA guidance corpus pages.
+"""Phase B - Heading-aware chunking of FDA guidance corpus pages.
 
 Strategy
 --------

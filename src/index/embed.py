@@ -1,4 +1,4 @@
-"""Phase C – Embed chunks and index into FAISS (persistent, versioned).
+"""Phase C - Embed chunks and index into FAISS (persistent, versioned).
 
 We pre-compute embeddings ourselves so that document vs. query prefixes
 are applied correctly (important for BGE models). FAISS stores the
